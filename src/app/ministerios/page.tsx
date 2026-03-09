@@ -6,7 +6,7 @@ import { getMinistries } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Ministérios",
   description:
-    "Conheça os ministérios da Igreja Batista Central Leste. Adoração, Jovens, Infantil, Mulheres, Homens e Missões.",
+    "Conheça os ministérios da Igreja Batista Central Leste: Adoração, Mulheres, Homens e Missões.",
 };
 
 export default async function MinisteriosPage() {
@@ -50,59 +50,70 @@ export default async function MinisteriosPage() {
         </div>
       </section>
 
-      {/* ── MINISTRIES GRID ── */}
+      {/* ── MINISTRIES ── */}
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {ministries.map((ministry) => (
-              <div
-                key={ministry.id}
-                className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col"
-              >
-                {/* Image */}
-                <div className="relative h-56 overflow-hidden">
-                  <Image
-                    src={ministry.image}
-                    alt={ministry.name}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-700"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                  {/* Color accent dot */}
-                  <div
-                    className="absolute top-4 right-4 w-3 h-3 rounded-full"
-                    style={{ backgroundColor: ministry.color }}
-                  />
-                </div>
-
-                {/* Content */}
-                <div className="p-7 flex flex-col flex-1">
-                  <h3 className="font-display text-xl font-bold text-[#1a1918] mb-3">
-                    {ministry.name}
-                  </h3>
-                  <p className="text-[#7a7570] font-body text-sm leading-relaxed flex-1 mb-5">
-                    {ministry.description}
-                  </p>
-
-                  {/* Details */}
-                  <div className="border-t border-[#f0ede6] pt-4 space-y-2">
-                    <div className="flex items-center gap-2 text-xs text-[#7a7570] font-body">
-                      <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                      </svg>
-                      <span><strong className="text-[#1a1918]">Líder:</strong> {ministry.leader}</span>
+          <div className="grid md:grid-cols-2 gap-12">
+            {ministries.map((ministry, idx) => {
+              const isEven = idx % 2 === 0;
+              return (
+                <div
+                  key={ministry.id}
+                  className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500"
+                >
+                  {/* Image */}
+                  <div className="relative h-64 overflow-hidden">
+                    <Image
+                      src={ministry.image}
+                      alt={ministry.name}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-700"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                    <div
+                      className="absolute top-4 right-4 w-3 h-3 rounded-full"
+                      style={{ backgroundColor: ministry.color }}
+                    />
+                    <div className="absolute bottom-5 left-6">
+                      <h3 className="font-display text-2xl font-bold text-white">
+                        {ministry.name}
+                      </h3>
                     </div>
-                    <div className="flex items-center gap-2 text-xs text-[#7a7570] font-body">
-                      <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      </svg>
-                      <span>{ministry.meetingInfo}</span>
+                  </div>
+
+                  {/* Content */}
+                  <div className="p-7">
+                    <p className="text-[#7a7570] font-body leading-relaxed mb-5">
+                      {ministry.description}
+                    </p>
+                    <div className="border-t border-[#f0ede6] pt-4 flex items-center justify-between">
+                      <div className="text-sm font-body">
+                        <span className="text-[#7a7570]">Líder: </span>
+                        <span className="font-semibold text-[#1a1918]">{ministry.leader}</span>
+                        <span className="text-[#b8b4ae] mx-2">·</span>
+                        <span className="text-[#7a7570]">{ministry.meetingInfo}</span>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
+        </div>
+      </section>
+
+      {/* ── ALSO CHECK DEPARTMENTS ── */}
+      <section className="py-16 bg-[#f0ede6]">
+        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+          <p className="text-[#7a7570] font-body text-base mb-2">
+            Procurando pelos grupos de Kids, Teens, Jovem, Casais ou Maturidade Cristã?
+          </p>
+          <Link
+            href="/departamentos"
+            className="text-[#c8a84b] hover:text-[#9e7f30] font-body font-semibold transition-colors"
+          >
+            Acesse a página de Departamentos →
+          </Link>
         </div>
       </section>
 

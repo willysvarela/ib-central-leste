@@ -6,7 +6,7 @@ import { getChurchInfo, getVisitorFaqs } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Planeje sua Visita",
   description:
-    "Primeira vez na IBCL? Veja o que esperar, horários dos cultos, endereço e como é o nosso ambiente. Igreja Batista na Zona Leste de Manaus — Av. Cosme Ferreira, 2690.",
+    "Primeira vez na IBCL? Veja o que esperar, horários dos cultos, endereço e como é o nosso ambiente. Igreja Batista na Manaus — Av. Cosme Ferreira, 2690.",
 };
 
 export default async function VisitantePage() {
@@ -159,7 +159,7 @@ export default async function VisitantePage() {
             </h2>
             <p className="text-[#2d7a6d] font-body leading-relaxed mb-4">
               A IBCL nasceu de um grupo de famílias com um sonho: ser uma comunidade
-              cristã genuína na Zona Leste de Manaus. Em mais de 20 anos de história,
+              cristã genuína na Manaus. Em mais de 20 anos de história,
               crescemos em número, em impacto e em fé.
             </p>
             <p className="text-[#2d7a6d] font-body leading-relaxed">

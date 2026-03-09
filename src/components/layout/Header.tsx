@@ -39,7 +39,7 @@ export function Header({ churchInfo }: { churchInfo: ChurchInfo }) {
             📍 Av. Cosme Ferreira, 2690 · Aleixo · Manaus, AM
           </span>
           <span className="flex items-center gap-4">
-            <span>🕗 Dom 8h e 19h &nbsp;·&nbsp; Qua 19h30 &nbsp;·&nbsp; Sáb 19h30</span>
+            <span>🕗 Dom 18h</span>
             <a
               href="https://www.youtube.com/@videosibcl"
               target="_blank"
@@ -121,7 +121,7 @@ export function Header({ churchInfo }: { churchInfo: ChurchInfo }) {
           {/* Mini info bar */}
           <div className="py-3 mb-2 border-b border-[#eafaf8] text-xs text-[#28a492] font-body">
             📍 Av. Cosme Ferreira, 2690 · Aleixo, Manaus<br />
-            🕗 Dom 8h e 19h &nbsp;·&nbsp; Qua e Sáb 19h30
+            🕗 Dom 18h
           </div>
           {NAV_ITEMS.map((item) => (
             <Link

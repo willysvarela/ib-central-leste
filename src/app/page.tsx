@@ -1,3 +1,5 @@
+export const revalidate = 3600; // revalidate sermons every hour
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -26,13 +28,12 @@ export default async function HomePage() {
             <div>
               <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#eafaf8] text-[#28a492] text-xs font-body font-semibold mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#32cdb6] inline-block" />
-                Manaus · Zona Leste · Desde 2004
+                Manaus, AM · Desde 2004
               </span>
 
               <h1 className="font-display text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold text-[#0a2924] leading-tight mb-6">
                 Uma comunidade de fé na{" "}
-                <span className="text-[#32cdb6]">Zona Leste</span>{" "}
-                de Manaus
+                <span className="text-[#32cdb6]">Manaus</span>
               </h1>
 
               <p className="text-lg text-[#2d7a6d] font-body leading-relaxed mb-8 max-w-lg">
@@ -209,11 +210,11 @@ export default async function HomePage() {
               Sobre a IBCL
             </p>
             <h2 className="font-display text-4xl lg:text-5xl font-bold text-[#0a2924] mb-6 leading-tight">
-              Servindo a Zona Leste de Manaus desde 2004
+              Servindo a Manaus desde 2004
             </h2>
             <p className="text-[#2d7a6d] font-body text-base leading-relaxed mb-4">
               A Igreja Batista Central Leste nasceu do sonho de ser uma comunidade
-              de fé genuína na Zona Leste de Manaus. Em dois décadas, crescemos em
+              de fé genuína na Manaus. Em dois décadas, crescemos em
               número e em impacto — mas nosso coração continua o mesmo: proclamar
               o Evangelho e fazer discípulos.
             </p>
@@ -362,7 +363,7 @@ export default async function HomePage() {
               Venha nos visitar
             </p>
             <h2 className="font-display text-4xl font-bold text-white mb-6">
-              Nos domingos às 8h e às 19h
+              Nos domingos às 18h
             </h2>
             <p className="text-white/70 font-body leading-relaxed mb-8">
               Estamos na Av. Cosme Ferreira, 2690 — bairro Aleixo, Zona Leste de
@@ -372,8 +373,8 @@ export default async function HomePage() {
             <div className="space-y-4 mb-8">
               {[
                 { icon: "📍", label: "Endereço", value: "Av. Cosme Ferreira, 2690 — Aleixo, Manaus/AM" },
-                { icon: "🕗", label: "Domingos", value: "8h00 e 19h00" },
-                { icon: "🕗", label: "Quarta e Sábado", value: "19h30" },
+                { icon: "🕗", label: "Domingos", value: "18h00" },
+                
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3">
                   <span className="text-lg mt-0.5">{item.icon}</span>

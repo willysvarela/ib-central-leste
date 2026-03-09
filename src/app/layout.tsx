@@ -23,11 +23,11 @@ export const metadata: Metadata = {
     template: "%s | Igreja Batista Central Leste",
   },
   description:
-    "Igreja Batista Central Leste — cultos todo domingo às 8h e 19h na Av. Cosme Ferreira, 2690, Aleixo, Manaus-AM. Fé, Palavra de Deus e Amizade desde 2004.",
+    "Igreja Batista Central Leste — culto todo domingo às 18h na Av. Cosme Ferreira, 2690, Aleixo, Manaus-AM. Fé, Palavra de Deus e Amizade desde 2004.",
   keywords: [
     "Igreja em Manaus",
     "Igreja Batista Manaus",
-    "Igreja na Zona Leste de Manaus",
+    "Igreja na Manaus",
     "Culto domingo Manaus",
     "Igreja Batista Central Leste",
     "IBCL Manaus",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     siteName: "Igreja Batista Central Leste",
     title: "Igreja Batista Central Leste — Manaus, AM",
     description:
-      "Fé, Palavra de Deus e Amizade. Cultos todo domingo às 8h e 19h na Zona Leste de Manaus.",
+      "Fé, Palavra de Deus e Amizade. Cultos todo domingo às 18h em Manaus.",
   },
 };
 
@@ -48,7 +48,7 @@ const schemaOrg = {
   "@type": "Church",
   name: "Igreja Batista Central Leste",
   alternateName: "IBCL",
-  description: "Fé, Palavra de Deus e Amizade. Igreja Batista na Zona Leste de Manaus desde 2004.",
+  description: "Fé, Palavra de Deus e Amizade. Igreja Batista na Manaus desde 2004.",
   url: "https://ibcentralleste.com.br",
   telephone: "+559299999-0000",
   email: "contato@ibcentralleste.com.br",
@@ -65,7 +65,7 @@ const schemaOrg = {
     latitude: -3.09,
     longitude: -59.99,
   },
-  openingHours: ["Su 08:00-10:00", "Su 19:00-21:00", "We 19:30-21:30", "Sa 19:30-21:30"],
+  openingHours: ["Su 18:00-20:00"],
   sameAs: [
     "https://instagram.com/ibcentralleste",
     "https://facebook.com/ibcentralleste",

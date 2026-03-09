@@ -125,15 +125,7 @@ export async function getChurchInfo(): Promise<ChurchInfo> {
     services: [
       {
         day: "Domingo",
-        times: ["08h00", "19h00"],
-      },
-      {
-        day: "Quarta-feira",
-        times: ["19h30"],
-      },
-      {
-        day: "Sábado",
-        times: ["19h30"],
+        times: ["18h00"],
       },
     ],
     socials: [
@@ -168,7 +160,7 @@ export async function getHeroSlides(): Promise<HeroSlide[]> {
     {
       headline: "Servindo Manaus desde 2004",
       subheadline:
-        "Mais de 20 anos transformando vidas na Zona Leste de Manaus.",
+        "Mais de 20 anos transformando vidas na Manaus.",
       cta: { label: "Nossa história", href: "/visitante#historia" },
       image:
         "https://images.unsplash.com/photo-1477420040000-5f0eb7b17b87?auto=format&fit=crop&w=1920&q=80",
@@ -182,7 +174,7 @@ export async function getUpcomingEvents(): Promise<EventItem[]> {
       id: "1",
       title: "Culto de Domingo",
       date: "Todo domingo",
-      time: "08h e 19h",
+      time: "18h",
       location: "Templo principal",
       image:
         "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
@@ -221,42 +213,88 @@ export async function getUpcomingEvents(): Promise<EventItem[]> {
   ];
 }
 
+const YT_CHANNEL_ID = "UCXRSHyqUNm3jJVwGfpOn2HA";
+const YT_FEED = `https://www.youtube.com/feeds/videos.xml?channel_id=${YT_CHANNEL_ID}`;
+
+function parseDate(iso: string): string {
+  const d = new Date(iso);
+  return d.toLocaleDateString("pt-BR", { day: "numeric", month: "short", year: "numeric" });
+}
+
+function extractParts(rawTitle: string): { title: string; speaker: string; series: string } {
+  // Format from channel: "Culto familiar IBCL - [Title] | [Speaker]"
+  const [seriesAndTitle, speaker] = rawTitle.split(" | ");
+  const dashIdx = seriesAndTitle.indexOf(" - ");
+  const series = dashIdx >= 0 ? seriesAndTitle.slice(0, dashIdx).trim() : "Culto IBCL";
+  const title = dashIdx >= 0 ? seriesAndTitle.slice(dashIdx + 3).trim() : rawTitle;
+  return { title, speaker: speaker?.trim() ?? "IBCL", series };
+}
+
 export async function getFeaturedSermons(): Promise<SermonItem[]> {
-  return [
-    {
-      id: "1",
-      title: "O Propósito da Fé",
-      speaker: "Pr. Daniel Costa",
-      series: "Fundamentos da Fé",
-      date: "2 Mar 2025",
-      duration: "45 min",
-      thumbnail:
-        "https://images.unsplash.com/photo-1524508762098-d40de8a22fa0?auto=format&fit=crop&w=800&q=80",
-      youtubeUrl: "https://youtube.com/@ibcentralleste",
-    },
-    {
-      id: "2",
-      title: "Comunhão que Transforma",
-      speaker: "Pr. Daniel Costa",
-      series: "Fundamentos da Fé",
-      date: "23 Fev 2025",
-      duration: "42 min",
-      thumbnail:
-        "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80",
-      youtubeUrl: "https://youtube.com/@ibcentralleste",
-    },
-    {
-      id: "3",
-      title: "A Graça que Sustenta",
-      speaker: "Ev. Marcos Lima",
-      series: "Série Especial",
-      date: "16 Fev 2025",
-      duration: "38 min",
-      thumbnail:
-        "https://images.unsplash.com/photo-1507692049790-de58290a4759?auto=format&fit=crop&w=800&q=80",
-      youtubeUrl: "https://youtube.com/@ibcentralleste",
-    },
-  ];
+  try {
+    const res = await fetch(YT_FEED, { next: { revalidate: 3600 } });
+    if (!res.ok) throw new Error("feed unavailable");
+    const xml = await res.text();
+
+    const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 3);
+
+    return entries.map((m) => {
+      const entry = m[1];
+      const videoId = entry.match(/<yt:videoId>(.*?)<\/yt:videoId>/)?.[1] ?? "";
+      const rawTitle = entry.match(/<title>(.*?)<\/title>/)?.[1] ?? "";
+      const published = entry.match(/<published>(.*?)<\/published>/)?.[1] ?? "";
+      const thumbnail =
+        entry.match(/media:thumbnail url="(.*?)"/)?.[1] ??
+        `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+
+      const { title, speaker, series } = extractParts(rawTitle);
+
+      return {
+        id: videoId,
+        title,
+        speaker,
+        series,
+        date: parseDate(published),
+        duration: "",
+        thumbnail,
+        youtubeUrl: `https://www.youtube.com/watch?v=${videoId}`,
+      };
+    });
+  } catch {
+    // Fallback — replace with real IDs as needed
+    return [
+      {
+        id: "kFNuDhSH7Bg",
+        title: "A mulher sensata",
+        speaker: "Pr. Leandro Rodrigues",
+        series: "Culto familiar IBCL",
+        date: "8 de mar. de 2026",
+        duration: "",
+        thumbnail: "https://i.ytimg.com/vi/kFNuDhSH7Bg/hqdefault.jpg",
+        youtubeUrl: "https://www.youtube.com/watch?v=kFNuDhSH7Bg",
+      },
+      {
+        id: "9iND0eIpiMk",
+        title: "Conhecendo o Senhor, Parte 2",
+        speaker: "Pr. Leandro Rodrigues",
+        series: "Culto familiar IBCL",
+        date: "2 de mar. de 2026",
+        duration: "",
+        thumbnail: "https://i.ytimg.com/vi/9iND0eIpiMk/hqdefault.jpg",
+        youtubeUrl: "https://www.youtube.com/watch?v=9iND0eIpiMk",
+      },
+      {
+        id: "8iADKIczY8Q",
+        title: "Conhecendo o Senhor",
+        speaker: "Pr. Leandro Rodrigues",
+        series: "Culto familiar IBCL",
+        date: "23 de fev. de 2026",
+        duration: "",
+        thumbnail: "https://i.ytimg.com/vi/8iADKIczY8Q/hqdefault.jpg",
+        youtubeUrl: "https://www.youtube.com/watch?v=8iADKIczY8Q",
+      },
+    ];
+  }
 }
 
 // ─── Visitor Page ─────────────────────────────────────────────────────────────
@@ -358,7 +396,7 @@ const DEPARTMENTS_DATA: Department[] = [
     description: "Um espaço seguro, colorido e cheio de vida para crianças entre 3 e 11 anos encontrarem Deus de forma lúdica e transformadora.",
     overview: "O IBCL Kids existe para que cada criança conheça Jesus de um jeito real. Acreditamos que a fé deve ser plantada cedo — por isso criamos um ambiente seguro, divertido e biblicamente rico para crianças de 3 a 11 anos. Funcionamos aos domingos durante os cultos, em paralelo à programação dos adultos, para que toda a família possa crescer ao mesmo tempo.",
     leaders: "Rickson e Dayane",
-    meetingInfo: "Domingo, durante os cultos (8h e 19h)",
+    meetingInfo: "Domingo, durante os cultos (18h)",
     color: "#e81725",
     image: "https://images.unsplash.com/photo-1540479859555-17af45c78602?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1920&q=80",

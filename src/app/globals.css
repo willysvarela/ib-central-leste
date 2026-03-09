@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Colors ── */
+  --color-gold: #c8a84b;
+  --color-gold-light: #e2c97e;
+  --color-gold-dark: #9e7f30;
+  --color-charcoal: #1a1918;
+  --color-charcoal-light: #2d2b29;
+  --color-cream: #f9f6f0;
+  --color-muted: #7a7570;
+  --color-muted-light: #b8b4ae;
+  --color-surface: #f0ede6;
+  --color-dark-section: #111110;
+
+  /* ── Fonts ── */
+  --font-display: var(--font-playfair), "Georgia", serif;
+  --font-body: var(--font-dm-sans), "Helvetica Neue", sans-serif;
+
+  /* ── Spacing ── */
+  --spacing-section: 6rem;
+}
+
+/* ── Base ── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+/* ── Custom Utilities ── */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .bg-gold {
+    background-color: var(--color-gold);
+  }
+
+  .text-gold {
+    color: var(--color-gold);
+  }
+
+  .border-gold {
+    border-color: var(--color-gold);
+  }
+
+  .text-muted {
+    color: var(--color-muted);
+  }
+
+  .bg-cream {
+    background-color: var(--color-cream);
+  }
+
+  .bg-surface {
+    background-color: var(--color-surface);
+  }
+
+  .bg-dark-section {
+    background-color: var(--color-dark-section);
+  }
+
+  .bg-charcoal {
+    background-color: var(--color-charcoal);
+  }
+
+  .section-padding {
+    padding-top: var(--spacing-section);
+    padding-bottom: var(--spacing-section);
+  }
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted-light);
+  border-radius: 3px;
+}

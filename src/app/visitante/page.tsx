@@ -6,7 +6,7 @@ import { getChurchInfo, getVisitorFaqs } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Planeje sua Visita",
   description:
-    "Primeira vez na IBCL? Saiba o que esperar, horários de culto, como chegar e outras informações para sua visita.",
+    "Primeira vez na IBCL? Veja o que esperar, horários dos cultos, endereço e como é o nosso ambiente. Igreja Batista na Zona Leste de Manaus — Av. Cosme Ferreira, 2690.",
 };
 
 export default async function VisitantePage() {
@@ -14,245 +14,184 @@ export default async function VisitantePage() {
 
   return (
     <>
-      {/* ── PAGE HERO ── */}
-      <section className="relative h-[55vh] min-h-[400px] flex items-end">
-        <div className="absolute inset-0">
-          <Image
-            src="https://images.unsplash.com/photo-1529156069-d6a44e580cb6?auto=format&fit=crop&w=1920&q=80"
-            alt="Comunidade IBCL"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0a2924] via-black/50 to-black/30" />
-        </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-16">
-          <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
-            Primeira visita
-          </p>
-          <h1 className="font-display text-5xl md:text-6xl font-bold text-white">
-            Planeje sua visita
-          </h1>
-        </div>
-      </section>
-
-      {/* ── INTRO ── */}
-      <section className="py-20 bg-[#0a2924]">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-5">
-            Você é bem-vindo exatamente como é
-          </h2>
-          <p className="text-white/70 font-body text-lg leading-relaxed">
-            Seja qual for sua história, sua busca ou seu momento de vida — a IBCL
-            é um lugar de acolhimento. Não há pressão, não há código de vestimenta,
-            não há formalidades. Venha como você é.
-          </p>
+      {/* ── PAGE HEADER ── */}
+      <section className="pt-32 pb-16 border-b border-[#d6f5f0]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <nav className="flex items-center gap-2 text-xs text-[#2d7a6d] font-body mb-6">
+            <Link href="/" className="hover:text-[#0a2924] transition-colors">Início</Link>
+            <span>/</span>
+            <span className="text-[#0a2924]">Visitante</span>
+          </nav>
+          <div className="max-w-2xl">
+            <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-4">
+              Primeira visita
+            </p>
+            <h1 className="font-display text-5xl md:text-6xl font-bold text-[#0a2924] mb-5">
+              Você é bem-vindo<br />exatamente como é
+            </h1>
+            <p className="text-lg text-[#2d7a6d] font-body leading-relaxed">
+              Sem código de vestimenta. Sem obrigações. Só venha. A IBCL é um lugar
+              de acolhimento para qualquer pessoa — seja qual for sua história.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* ── O QUE ESPERAR ── */}
       <section className="py-24">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-20 items-start">
+          <div>
+            <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-4">
               Sua primeira vez
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#0a2924]">
-              O que esperar
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-6">
+              O que esperar no culto
             </h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                icon: (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
-                ),
-                title: "Louvor",
-                description:
-                  "Abrimos com um tempo de louvor com músicas contemporâneas e tradicionais. Nossa equipe de adoração prepara uma atmosfera acolhedora para todos.",
-              },
-              {
-                icon: (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                ),
-                title: "Palavra",
-                description:
-                  "A pregação da Bíblia é o coração do nosso culto. Mensagens práticas, fundamentadas na Escritura, aplicadas à vida real. Em torno de 40 minutos.",
-              },
-              {
-                icon: (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                ),
-                title: "Comunhão",
-                description:
-                  "Após o culto, ficamos para tomar um café, conversar e nos conhecer melhor. Esse é um dos momentos mais especiais da nossa semana.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="text-center p-8 bg-[#eafaf8] rounded-2xl">
-                <div className="w-14 h-14 rounded-full bg-[#32cdb6]/20 flex items-center justify-center mx-auto mb-5">
-                  <svg className="w-7 h-7 text-[#32cdb6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    {item.icon}
-                  </svg>
-                </div>
-                <h3 className="font-display text-xl font-bold text-[#0a2924] mb-3">{item.title}</h3>
-                <p className="text-[#2d7a6d] font-body leading-relaxed text-sm">{item.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── HORÁRIOS + ENDEREÇO ── */}
-      <section className="py-24 bg-[#071d19]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-2 gap-16">
-          {/* Horários */}
-          <div>
-            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
-              Quando
+            <p className="text-[#2d7a6d] font-body leading-relaxed mb-10">
+              Nossos cultos duram aproximadamente 1h30 e são momentos de
+              celebração, aprendizado e comunhão. Não há roteiro rígido — é um
+              encontro genuíno.
             </p>
-            <h2 className="font-display text-3xl font-bold text-white mb-8">
-              Horários dos cultos
-            </h2>
-            <div className="space-y-4">
-              {church.services.map((s) => (
-                <div
-                  key={s.day}
-                  className="flex items-center justify-between py-4 border-b border-white/10"
-                >
-                  <span className="font-display text-lg font-semibold text-white">{s.day}</span>
-                  <span className="font-body text-[#32cdb6] font-medium">
-                    {s.times.join(" · ")}
-                  </span>
-                </div>
-              ))}
-            </div>
-            <div className="mt-8 p-5 bg-white/5 rounded-xl border border-white/10">
-              <p className="text-sm text-white/70 font-body leading-relaxed">
-                <span className="text-white font-semibold">📡 Também online:</span>{" "}
-                Todos os cultos são transmitidos ao vivo pelo YouTube e Facebook. Acesse{" "}
-                <a
-                  href="https://youtube.com/@ibcentralleste"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#32cdb6] hover:underline"
-                >
-                  @ibcentralleste
-                </a>{" "}
-                para assistir.
-              </p>
-            </div>
-          </div>
 
-          {/* Endereço */}
-          <div>
-            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
-              Onde
-            </p>
-            <h2 className="font-display text-3xl font-bold text-white mb-8">
-              Como chegar
-            </h2>
-            <address className="not-italic text-white/80 font-body text-lg leading-relaxed mb-6">
-              {church.address}
-              <br />
-              {church.city}
-              <br />
-              <span className="text-white/50 text-sm">{church.cep}</span>
-            </address>
-            <div className="space-y-3 mb-8">
+            <div className="space-y-8">
               {[
-                "Estacionamento gratuito disponível",
-                "Acessível para cadeirantes",
-                "Segurança no estacionamento",
+                {
+                  step: "01",
+                  title: "Chegada e acolhida",
+                  body: "Nossa equipe de recepção te dá as boas-vindas. Se for a primeira vez, se apresente — adoramos conhecer pessoas novas.",
+                },
+                {
+                  step: "02",
+                  title: "Louvor",
+                  body: "Abrimos com um tempo de adoração a Deus. Músicas contemporâneas e tradicionais, em um ambiente de celebração.",
+                },
+                {
+                  step: "03",
+                  title: "Palavra",
+                  body: "Pregação bíblica de aproximadamente 40 minutos. Prática, aplicada à vida real, sem linguagem complicada.",
+                },
+                {
+                  step: "04",
+                  title: "Comunhão",
+                  body: "Após o culto, a maioria fica para tomar um café e conversar. Esse momento informal é um dos mais ricos da semana.",
+                },
               ].map((item) => (
-                <div key={item} className="flex items-center gap-3 text-white/70 font-body text-sm">
-                  <svg className="w-4 h-4 text-[#32cdb6] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  {item}
+                <div key={item.step} className="flex gap-5">
+                  <span className="font-display text-3xl font-bold text-[#adebe2] leading-none flex-shrink-0 w-10">
+                    {item.step}
+                  </span>
+                  <div>
+                    <h3 className="font-display text-lg font-bold text-[#0a2924] mb-1">{item.title}</h3>
+                    <p className="text-sm text-[#2d7a6d] font-body leading-relaxed">{item.body}</p>
+                  </div>
                 </div>
               ))}
             </div>
-            <a
-              href={church.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] font-body font-semibold rounded-md transition-colors"
-            >
-              Abrir no Google Maps
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-              </svg>
-            </a>
+          </div>
+
+          <div className="sticky top-28 space-y-5">
+            {/* Service times card */}
+            <div className="bg-[#0a2924] rounded-2xl p-7 text-white">
+              <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-5">
+                Próximos cultos
+              </p>
+              {church.services.map((s) => (
+                <div key={s.day} className="flex justify-between items-center py-3 border-b border-white/10 last:border-0">
+                  <span className="font-body font-semibold text-white">{s.day}</span>
+                  <span className="font-body text-[#32cdb6] font-medium">{s.times.join(" · ")}</span>
+                </div>
+              ))}
+              <Link
+                href="/contato"
+                className="mt-6 block text-center py-3 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] font-body font-semibold rounded-xl transition-colors text-sm"
+              >
+                Tenho dúvidas — falar com a gente
+              </Link>
+            </div>
+
+            {/* Address card */}
+            <div className="bg-[#eafaf8] rounded-2xl p-7 border border-[#d6f5f0]">
+              <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-4">
+                Como chegar
+              </p>
+              <address className="not-italic text-[#0a2924] font-body font-medium mb-4">
+                Av. Cosme Ferreira, 2690<br />
+                Aleixo · Manaus, AM<br />
+                <span className="text-[#2d7a6d] text-sm">CEP 69.085-000</span>
+              </address>
+              <ul className="space-y-1.5 text-sm text-[#2d7a6d] font-body mb-5">
+                {["Estacionamento gratuito", "Acessível para cadeirantes", "Segurança no local"].map((i) => (
+                  <li key={i} className="flex items-center gap-2">
+                    <svg className="w-3.5 h-3.5 text-[#32cdb6] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                    </svg>
+                    {i}
+                  </li>
+                ))}
+              </ul>
+              <a
+                href={church.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-[#32cdb6] hover:text-[#28a492] font-body font-semibold transition-colors"
+              >
+                Abrir no Google Maps →
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ── NOSSA HISTÓRIA ── */}
-      <section id="historia" className="py-24">
+      {/* ── HISTÓRIA ── */}
+      <section id="historia" className="py-24 bg-[#eafaf8] border-y border-[#d6f5f0]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
-          <div className="relative h-[420px] rounded-2xl overflow-hidden">
+          <div className="h-[400px] relative rounded-2xl overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1477420040000-5f0eb7b17b87?auto=format&fit=crop&w=800&q=80"
-              alt="Igreja Batista Central Leste"
-              fill
-              className="object-cover"
+              src="https://images.unsplash.com/photo-1477420040000-5f0eb7b17b87?auto=format&fit=crop&w=900&q=85"
+              alt="Igreja Batista Central Leste — Manaus"
+              fill className="object-cover"
             />
           </div>
           <div>
-            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
-              Nossa história
-            </p>
-            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-6">
+            <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-4">Nossa história</p>
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-5">
               Plantada em 2004, crescendo até hoje
             </h2>
             <p className="text-[#2d7a6d] font-body leading-relaxed mb-4">
-              A Igreja Batista Central Leste nasceu com um sonho simples: ser uma
-              comunidade de fé genuína na Zona Leste de Manaus. Em 2004, um pequeno
-              grupo de famílias se reuniu com o propósito de viver o Evangelho de
-              forma prática e transformadora.
-            </p>
-            <p className="text-[#2d7a6d] font-body leading-relaxed mb-4">
-              Ao longo dos anos, a IBCL cresceu em número e em impacto. Hoje temos
-              ministérios para todas as idades, grupos de células em vários bairros
-              e ações sociais que alcançam centenas de famílias em Manaus.
+              A IBCL nasceu de um grupo de famílias com um sonho: ser uma comunidade
+              cristã genuína na Zona Leste de Manaus. Em mais de 20 anos de história,
+              crescemos em número, em impacto e em fé.
             </p>
             <p className="text-[#2d7a6d] font-body leading-relaxed">
-              Nossa missão continua a mesma: proclamar o Evangelho de Jesus Cristo
-              e fazer discípulos que transformam sua cidade.
+              Hoje temos ministérios para todas as idades, grupos de oração em
+              vários bairros da cidade e uma presença ativa na comunidade local.
+              A missão continua a mesma: proclamar o Evangelho e fazer discípulos.
             </p>
           </div>
         </div>
       </section>
 
       {/* ── FAQ ── */}
-      <section className="py-24 bg-[#eafaf8]">
+      <section className="py-24">
         <div className="max-w-3xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+          <div className="mb-14">
+            <p className="text-[#32cdb6] text-xs uppercase tracking-widest font-body font-bold mb-3">
               Dúvidas frequentes
             </p>
             <h2 className="font-display text-4xl font-bold text-[#0a2924]">
               Perguntas e respostas
             </h2>
           </div>
-          <div className="space-y-4">
-            {faqs.map((faq, idx) => (
-              <details
-                key={idx}
-                className="bg-white rounded-xl p-6 group cursor-pointer"
-              >
-                <summary className="font-display text-base font-bold text-[#0a2924] list-none flex items-center justify-between gap-4">
+          <div className="divide-y divide-[#eafaf8]">
+            {faqs.map((faq, i) => (
+              <details key={i} className="group py-5 cursor-pointer">
+                <summary className="flex items-center justify-between gap-4 font-display font-bold text-[#0a2924] list-none text-base hover:text-[#32cdb6] transition-colors">
                   {faq.question}
-                  <svg
-                    className="w-5 h-5 text-[#32cdb6] flex-shrink-0 group-open:rotate-180 transition-transform"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  <svg className="w-5 h-5 text-[#32cdb6] flex-shrink-0 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
                   </svg>
                 </summary>
-                <p className="mt-4 text-[#2d7a6d] font-body leading-relaxed text-sm">
+                <p className="mt-4 text-[#2d7a6d] font-body text-sm leading-relaxed">
                   {faq.answer}
                 </p>
               </details>
@@ -262,25 +201,19 @@ export default async function VisitantePage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-20 bg-[#32cdb6]">
+      <section className="py-20 bg-[#eafaf8] border-t border-[#d6f5f0]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-4">
-            Pronto para nos visitar?
+            Ainda com dúvidas?
           </h2>
-          <p className="text-[#0a2924]/70 font-body mb-8">
-            Tem mais alguma dúvida? Nossa equipe vai adorar te responder.
+          <p className="text-[#2d7a6d] font-body mb-8">
+            Nossa equipe responde rápido. Pode mandar mensagem.
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contato"
-              className="px-8 py-4 bg-[#0a2924] hover:bg-[#145249] text-white font-body font-semibold rounded-md transition-colors"
-            >
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link href="/contato" className="px-8 py-3.5 bg-[#32cdb6] hover:bg-[#28a492] text-white font-body font-semibold rounded-xl transition-colors">
               Falar com a gente
             </Link>
-            <Link
-              href="/ministerios"
-              className="px-8 py-4 border-2 border-[#0a2924]/30 hover:border-[#0a2924] text-[#0a2924] font-body font-semibold rounded-md transition-colors"
-            >
+            <Link href="/ministerios" className="px-8 py-3.5 border border-[#adebe2] hover:border-[#32cdb6] text-[#0a2924] font-body font-medium rounded-xl transition-colors">
               Ver ministérios
             </Link>
           </div>

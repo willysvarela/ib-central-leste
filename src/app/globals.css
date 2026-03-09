@@ -2,8 +2,6 @@
 
 @theme {
   /* ── Brand Palette ── */
-
-  /* Turquoise (PRIMARY) */
   --color-turquoise-50:  #eafaf8;
   --color-turquoise-100: #d6f5f0;
   --color-turquoise-200: #adebe2;
@@ -16,45 +14,21 @@
   --color-turquoise-900: #0a2924;
   --color-turquoise-950: #071d19;
 
-  /* Cotton Candy (secondary accent — energy, CTAs) */
-  --color-candy-50:  #fde8e9;
-  --color-candy-400: #ed4551;
   --color-candy-500: #e81725;
   --color-candy-600: #ba121e;
-
-  /* Mauve (tertiary — creative, teens) */
-  --color-mauve-400: #b54ce6;
   --color-mauve-500: #a320df;
-  --color-mauve-600: #8219b3;
-
-  /* Banana Cream (warm highlight) */
-  --color-banana-300: #f6eb6f;
   --color-banana-500: #f0dd0f;
-  --color-banana-600: #c0b10c;
-
-  /* Ghost White (deep blue accent) */
-  --color-ghost-400: #3363ff;
   --color-ghost-500: #003bff;
-  --color-ghost-600: #0030cc;
-
-  /* ── Semantic tokens ── */
-  --color-primary:        var(--color-turquoise-500);
-  --color-primary-light:  var(--color-turquoise-400);
-  --color-primary-dark:   var(--color-turquoise-600);
-  --color-dark-bg:        var(--color-turquoise-950);
-  --color-section-dark:   var(--color-turquoise-900);
-  --color-surface:        var(--color-turquoise-50);
 
   /* ── Fonts ── */
   --font-display: var(--font-playfair), "Georgia", serif;
   --font-body:    var(--font-dm-sans), "Helvetica Neue", sans-serif;
 }
 
-/* ── Base ── */
 html { scroll-behavior: smooth; }
 
 body {
-  background-color: #f0faf8;
+  background-color: #ffffff;
   color: #0a2924;
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
@@ -67,8 +41,7 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
-/* ── Scrollbar ── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #eafaf8; }
-::-webkit-scrollbar-thumb { background: #84e1d3; border-radius: 3px; }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #fff; }
+::-webkit-scrollbar-thumb { background: #adebe2; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #32cdb6; }

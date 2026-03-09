@@ -80,10 +80,12 @@ export interface Ministry {
 export interface Department {
   id: string;
   name: string;
+  ageRange?: string;
   description: string;
-  leader: string;
-  email: string;
+  leaders: string;
+  meetingInfo: string;
   image: string;
+  pageLink?: string;
 }
 
 export interface FaqItem {
@@ -122,7 +124,7 @@ export async function getChurchInfo(): Promise<ChurchInfo> {
     socials: [
       { platform: "instagram", href: "https://instagram.com/ibcentralleste" },
       { platform: "facebook", href: "https://facebook.com/ibcentralleste" },
-      { platform: "youtube", href: "https://youtube.com/@ibcentralleste" },
+      { platform: "youtube", href: "https://www.youtube.com/@videosibcl" },
     ],
     foundedYear: 2004,
   };
@@ -288,40 +290,18 @@ export async function getMinistries(): Promise<Ministry[]> {
       name: "Ministério de Adoração",
       description:
         "Lideramos a congregação na adoração a Deus através da música e das artes. Nossa equipe é composta por músicos, cantores e técnicos de som dedicados a criar uma atmosfera genuína de encontro com Deus.",
-      leader: "Anderson Melo",
+      leader: "Coordenação de Adoração",
       meetingInfo: "Ensaios: Sábados às 17h",
       image:
         "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
       color: "#C8A84B",
     },
     {
-      id: "jovens",
-      name: "Juventude IBCL",
-      description:
-        "Um espaço para jovens entre 15 e 30 anos crescerem em fé, construírem amizades reais e descobrirem o propósito de Deus para suas vidas. Cultos, retiros, missões e muito mais.",
-      leader: "Thiago Nascimento",
-      meetingInfo: "Sábados às 19h30",
-      image:
-        "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80",
-      color: "#2D6A4F",
-    },
-    {
-      id: "infantil",
-      name: "Ministério Infantil",
-      description:
-        "Plantamos a semente da fé nas crianças de 0 a 12 anos. Com atividades lúdicas, histórias bíblicas e adoração infantil, cada criança aprende sobre o amor de Deus de forma divertida e segura.",
-      leader: "Juliana Ferreira",
-      meetingInfo: "Domingos (durante os cultos)",
-      image:
-        "https://images.unsplash.com/photo-1540479859555-17af45c78602?auto=format&fit=crop&w=800&q=80",
-      color: "#E07B39",
-    },
-    {
       id: "mulheres",
       name: "Ministério de Mulheres",
       description:
         "Um ministério que fortalece mulheres por meio da Palavra, comunhão e serviço. Realizamos encontros, estudos bíblicos, retiros e ações sociais que impactam a vida das mulheres e de suas famílias.",
-      leader: "Pastora Graça Costa",
+      leader: "Coordenação de Mulheres",
       meetingInfo: "Quinzenais — Sábados às 15h",
       image:
         "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=800&q=80",
@@ -332,7 +312,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       name: "Ministério de Homens",
       description:
         "Um chamado para homens que querem crescer como líderes em casa, na igreja e na sociedade. Encontros de oração, estudo bíblico e projetos de impacto comunitário.",
-      leader: "Carlos Souza",
+      leader: "Coordenação de Homens",
       meetingInfo: "Sábados às 7h (café da manhã)",
       image:
         "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=80",
@@ -343,7 +323,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       name: "Missões",
       description:
         "Compartilhamos o Evangelho além de nossas paredes — no bairro, na cidade, no estado e além. Apoiamos missionários, realizamos ações evangelísticas e somos parceiros de missão no Amazonas.",
-      leader: "Pr. Renato Alves",
+      leader: "Coordenação de Missões",
       meetingInfo: "Reuniões mensais — primeira quarta",
       image:
         "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
@@ -357,64 +337,69 @@ export async function getMinistries(): Promise<Ministry[]> {
 export async function getDepartments(): Promise<Department[]> {
   return [
     {
-      id: "comunicacao",
-      name: "Comunicação",
+      id: "kids",
+      name: "IBCL Kids",
+      ageRange: "3 a 11 anos",
       description:
-        "Responsável pela identidade visual, redes sociais, transmissões ao vivo, fotografia e comunicação oficial da igreja. Garantimos que a mensagem da IBCL alcance mais pessoas.",
-      leader: "Rafael Monteiro",
-      email: "comunicacao@ibcentralleste.com.br",
+        "Um espaço seguro e divertido onde as crianças aprendem sobre o amor de Deus por meio de histórias bíblicas, atividades lúdicas e adoração infantil. Nossos líderes são capacitados para cuidar e ensinar com carinho.",
+      leaders: "Rickson e Dayane",
+      meetingInfo: "Domingo, durante os cultos",
       image:
-        "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1540479859555-17af45c78602?auto=format&fit=crop&w=800&q=80",
     },
     {
-      id: "ebd",
-      name: "Escola Bíblica Dominical",
+      id: "teens",
+      name: "IBCL Teens",
+      ageRange: "12 a 14 anos",
       description:
-        "O ensino sistemático da Bíblia para todas as idades, toda semana. Nossa EBD forma discípulos sólidos com fundamento na Palavra de Deus.",
-      leader: "Professora Sandra Lima",
-      email: "ebd@ibcentralleste.com.br",
+        "A adolescência é um momento de grandes escolhas. O IBCL Teens existe para acompanhar essa fase com fé, amizade e muito propósito. Estudos bíblicos, dinâmicas e momentos de comunhão toda semana.",
+      leaders: "Willys e Maisa",
+      meetingInfo: "Todo sábado, às 16h",
       image:
-        "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80",
     },
     {
-      id: "social",
-      name: "Ação Social",
+      id: "jovem",
+      name: "IBCL Jovem",
+      ageRange: "A partir de 15 anos (solteiros)",
       description:
-        "Expressamos o amor de Deus de forma prática. Distribuição de alimentos, apoio a famílias em vulnerabilidade e projetos de impacto na Zona Leste de Manaus.",
-      leader: "Deaconess Maria Santos",
-      email: "social@ibcentralleste.com.br",
+        "Um movimento de jovens que buscam viver o Evangelho com autenticidade. Cultos, retiros, missões e projetos que transformam não só quem participa, mas toda a cidade de Manaus.",
+      leaders: "Joanison e Jucielly",
+      meetingInfo: "Todo sábado, às 19h",
       image:
-        "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
     },
     {
-      id: "financas",
-      name: "Finanças e Mordomia",
+      id: "casais",
+      name: "IBCL Casais",
       description:
-        "Gestão transparente e responsável dos recursos da igreja, garantindo que os dízimos e ofertas sejam usados com integridade para a obra de Deus.",
-      leader: "Diácono Paulo Ramos",
-      email: "financas@ibcentralleste.com.br",
+        "Casamentos saudáveis constroem famílias saudáveis. O IBCL Casais promove encontros, eventos e Grupos de Oração (GOs) espalhados por toda Manaus para fortalecer os relacionamentos à luz da Palavra de Deus.",
+      leaders: "Drielle e Gabriel",
+      meetingInfo: "Eventos Especiais e Grupos de Oração (GOs)",
       image:
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1529156069-d6a44e580cb6?auto=format&fit=crop&w=800&q=80",
+      pageLink: "/casais",
     },
     {
-      id: "celulas",
-      name: "Grupos e Células",
+      id: "grupos-oracao",
+      name: "Grupos de Oração",
       description:
-        "Pequenos grupos que se reúnem em casas e bairros de Manaus para comunhão, oração e estudo bíblico. A igreja que se multiplica fora das quatro paredes.",
-      leader: "Pr. Daniel Costa",
-      email: "celulas@ibcentralleste.com.br",
+        "A oração é o motor da Igreja. Nossos grupos de oração se reúnem regularmente para interceder pela IBCL, pelas famílias e pela cidade de Manaus. Aberto a todos os membros e visitantes.",
+      leaders: "Coordenação pastoral",
+      meetingInfo: "Quartas-feiras, às 19h30",
       image:
-        "https://images.unsplash.com/photo-1529070538774-1843cb3265bb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1507692049790-de58290a4759?auto=format&fit=crop&w=800&q=80",
     },
     {
-      id: "eventos",
-      name: "Eventos e Recepção",
+      id: "maturidade",
+      name: "Maturidade Cristã",
+      ageRange: "A partir de 60 anos",
       description:
-        "Organização dos eventos, festas comemorativas, recepção de visitantes e hospitalidade. Cuidamos para que cada pessoa se sinta em casa na IBCL.",
-      leader: "Lúcia Teixeira",
-      email: "eventos@ibcentralleste.com.br",
+        "Um ministério que honra a experiência e a sabedoria dos nossos irmãos mais velhos. Momentos de comunhão, estudo bíblico e serviço — porque a maturidade na fé é um presente para toda a Igreja.",
+      leaders: "Evanildo e Ada",
+      meetingInfo: "Quinzenais — a confirmar",
       image:
-        "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80",
     },
   ];
 }

@@ -6,7 +6,7 @@ import { getDepartments } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Departamentos",
   description:
-    "Conheça os departamentos da Igreja Batista Central Leste: Comunicação, EBD, Ação Social, Finanças, Grupos e Eventos.",
+    "Conheça os departamentos da Igreja Batista Central Leste: IBCL Kids, Teens, Jovem, Casais, Grupos de Oração e Maturidade Cristã.",
 };
 
 export default async function DepartamentosPage() {
@@ -18,7 +18,7 @@ export default async function DepartamentosPage() {
       <section className="relative h-[55vh] min-h-[400px] flex items-end">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80"
+            src="https://images.unsplash.com/photo-1529156069-d6a44e580cb6?auto=format&fit=crop&w=1920&q=80"
             alt="Departamentos da IBCL"
             fill
             className="object-cover"
@@ -28,7 +28,7 @@ export default async function DepartamentosPage() {
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-16">
           <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
-            Estrutura da igreja
+            Faça parte
           </p>
           <h1 className="font-display text-5xl md:text-6xl font-bold text-white">
             Departamentos
@@ -40,71 +40,83 @@ export default async function DepartamentosPage() {
       <section className="py-20 bg-[#f0ede6]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1a1918] mb-5">
-            A estrutura que sustenta a missão
+            Uma comunidade para cada fase da vida
           </h2>
           <p className="text-[#7a7570] font-body text-lg leading-relaxed">
-            Os departamentos são os bastidores da IBCL — equipes dedicadas que
-            garantem o funcionamento, a transparência e o impacto da nossa
-            comunidade. Cada departamento opera com responsabilidade e compromisso
-            com o propósito da igreja.
+            Na IBCL, cada fase da vida tem um lugar especial. Nossos departamentos
+            são comunidades pensadas para acolher, discipular e conectar pessoas
+            com outras que vivem o mesmo momento — das crianças aos mais experientes
+            na fé.
           </p>
         </div>
       </section>
 
-      {/* ── DEPARTMENTS ── */}
+      {/* ── DEPARTMENTS GRID ── */}
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="space-y-8">
-            {departments.map((dept, idx) => {
-              const isEven = idx % 2 === 0;
-              return (
-                <div
-                  key={dept.id}
-                  className={`flex flex-col lg:flex-row gap-8 items-center bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow ${
-                    isEven ? "" : "lg:flex-row-reverse"
-                  }`}
-                >
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {departments.map((dept) => {
+              const cardContent = (
+                <div className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
                   {/* Image */}
-                  <div className="relative w-full lg:w-80 h-56 lg:h-64 flex-shrink-0">
+                  <div className="relative h-52 overflow-hidden">
                     <Image
                       src={dept.image}
                       alt={dept.name}
                       fill
-                      className="object-cover"
+                      className="object-cover group-hover:scale-105 transition-transform duration-700"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                    {dept.ageRange && (
+                      <div className="absolute bottom-4 left-4">
+                        <span className="px-3 py-1 bg-[#c8a84b] text-[#1a1918] text-xs font-body font-semibold rounded-full">
+                          {dept.ageRange}
+                        </span>
+                      </div>
+                    )}
+                    {dept.pageLink && (
+                      <div className="absolute top-4 right-4">
+                        <span className="px-2.5 py-1 bg-white/20 backdrop-blur-sm text-white text-xs font-body font-semibold rounded-full border border-white/30">
+                          Ver mais →
+                        </span>
+                      </div>
+                    )}
                   </div>
 
                   {/* Content */}
-                  <div className="flex-1 p-8 lg:py-10">
-                    <h3 className="font-display text-2xl font-bold text-[#1a1918] mb-3">
+                  <div className="p-7 flex flex-col flex-1">
+                    <h3 className="font-display text-xl font-bold text-[#1a1918] mb-3">
                       {dept.name}
                     </h3>
-                    <p className="text-[#7a7570] font-body leading-relaxed mb-6">
+                    <p className="text-[#7a7570] font-body text-sm leading-relaxed flex-1 mb-5">
                       {dept.description}
                     </p>
-                    <div className="flex flex-wrap gap-6">
-                      <div className="flex items-center gap-2 text-sm text-[#7a7570] font-body">
-                        <svg className="w-4 h-4 text-[#c8a84b] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                    <div className="border-t border-[#f0ede6] pt-4 space-y-2">
+                      <div className="flex items-center gap-2 text-xs text-[#7a7570] font-body">
+                        <svg className="w-3.5 h-3.5 text-[#c8a84b] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                         </svg>
-                        <span>
-                          <strong className="text-[#1a1918]">Responsável:</strong>{" "}
-                          {dept.leader}
-                        </span>
+                        <span><strong className="text-[#1a1918]">Líderes:</strong> {dept.leaders}</span>
                       </div>
-                      <div className="flex items-center gap-2 text-sm text-[#7a7570] font-body">
-                        <svg className="w-4 h-4 text-[#c8a84b] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                      <div className="flex items-center gap-2 text-xs text-[#7a7570] font-body">
+                        <svg className="w-3.5 h-3.5 text-[#c8a84b] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
-                        <a
-                          href={`mailto:${dept.email}`}
-                          className="hover:text-[#c8a84b] transition-colors"
-                        >
-                          {dept.email}
-                        </a>
+                        <span>{dept.meetingInfo}</span>
                       </div>
                     </div>
                   </div>
+                </div>
+              );
+
+              return dept.pageLink ? (
+                <Link key={dept.id} href={dept.pageLink} className="flex flex-col">
+                  {cardContent}
+                </Link>
+              ) : (
+                <div key={dept.id} className="flex flex-col">
+                  {cardContent}
                 </div>
               );
             })}
@@ -112,23 +124,33 @@ export default async function DepartamentosPage() {
         </div>
       </section>
 
-      {/* ── VOLUNTEER CTA ── */}
-      <section className="py-24 bg-[#c8a84b]">
+      {/* ── CTA ── */}
+      <section className="py-24 bg-[#111110]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-5">
-            Quer servir em um departamento?
-          </h2>
-          <p className="text-[#1a1918]/70 font-body text-lg mb-8 max-w-2xl mx-auto">
-            Todos os nossos departamentos são formados por voluntários com coração
-            para servir. Se você tem habilidades e quer contribuir, entre em
-            contato conosco.
+          <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            Próximo passo
           </p>
-          <Link
-            href="/contato"
-            className="inline-block px-8 py-4 bg-[#1a1918] hover:bg-[#2d2b29] text-white font-body font-semibold rounded-md transition-colors"
-          >
-            Quero servir
-          </Link>
+          <h2 className="font-display text-4xl font-bold text-white mb-6">
+            Encontre seu lugar na IBCL
+          </h2>
+          <p className="text-white/70 font-body text-lg leading-relaxed mb-10">
+            Venha nos visitar num domingo e conheça pessoalmente cada departamento.
+            Nossa equipe vai te ajudar a encontrar o grupo ideal para você.
+          </p>
+          <div className="flex flex-wrap justify-center gap-4">
+            <Link
+              href="/visitante"
+              className="px-8 py-4 bg-[#c8a84b] hover:bg-[#e2c97e] text-[#1a1918] font-body font-semibold rounded-md transition-colors"
+            >
+              Planejar minha visita
+            </Link>
+            <Link
+              href="/contato"
+              className="px-8 py-4 border border-white/30 hover:border-white text-white font-body font-semibold rounded-md transition-colors"
+            >
+              Falar com a gente
+            </Link>
+          </div>
         </div>
       </section>
     </>

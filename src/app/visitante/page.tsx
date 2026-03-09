@@ -24,10 +24,10 @@ export default async function VisitantePage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1a1918] via-black/50 to-black/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a2924] via-black/50 to-black/30" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-16">
-          <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+          <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
             Primeira visita
           </p>
           <h1 className="font-display text-5xl md:text-6xl font-bold text-white">
@@ -37,7 +37,7 @@ export default async function VisitantePage() {
       </section>
 
       {/* ── INTRO ── */}
-      <section className="py-20 bg-[#1a1918]">
+      <section className="py-20 bg-[#0a2924]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-white mb-5">
             Você é bem-vindo exatamente como é
@@ -54,10 +54,10 @@ export default async function VisitantePage() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
               Sua primeira vez
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918]">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924]">
               O que esperar
             </h2>
           </div>
@@ -88,14 +88,14 @@ export default async function VisitantePage() {
                   "Após o culto, ficamos para tomar um café, conversar e nos conhecer melhor. Esse é um dos momentos mais especiais da nossa semana.",
               },
             ].map((item) => (
-              <div key={item.title} className="text-center p-8 bg-[#f0ede6] rounded-2xl">
-                <div className="w-14 h-14 rounded-full bg-[#c8a84b]/20 flex items-center justify-center mx-auto mb-5">
-                  <svg className="w-7 h-7 text-[#c8a84b]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div key={item.title} className="text-center p-8 bg-[#eafaf8] rounded-2xl">
+                <div className="w-14 h-14 rounded-full bg-[#32cdb6]/20 flex items-center justify-center mx-auto mb-5">
+                  <svg className="w-7 h-7 text-[#32cdb6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     {item.icon}
                   </svg>
                 </div>
-                <h3 className="font-display text-xl font-bold text-[#1a1918] mb-3">{item.title}</h3>
-                <p className="text-[#7a7570] font-body leading-relaxed text-sm">{item.description}</p>
+                <h3 className="font-display text-xl font-bold text-[#0a2924] mb-3">{item.title}</h3>
+                <p className="text-[#2d7a6d] font-body leading-relaxed text-sm">{item.description}</p>
               </div>
             ))}
           </div>
@@ -103,11 +103,11 @@ export default async function VisitantePage() {
       </section>
 
       {/* ── HORÁRIOS + ENDEREÇO ── */}
-      <section className="py-24 bg-[#111110]">
+      <section className="py-24 bg-[#071d19]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-2 gap-16">
           {/* Horários */}
           <div>
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
               Quando
             </p>
             <h2 className="font-display text-3xl font-bold text-white mb-8">
@@ -120,7 +120,7 @@ export default async function VisitantePage() {
                   className="flex items-center justify-between py-4 border-b border-white/10"
                 >
                   <span className="font-display text-lg font-semibold text-white">{s.day}</span>
-                  <span className="font-body text-[#c8a84b] font-medium">
+                  <span className="font-body text-[#32cdb6] font-medium">
                     {s.times.join(" · ")}
                   </span>
                 </div>
@@ -134,7 +134,7 @@ export default async function VisitantePage() {
                   href="https://youtube.com/@ibcentralleste"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#c8a84b] hover:underline"
+                  className="text-[#32cdb6] hover:underline"
                 >
                   @ibcentralleste
                 </a>{" "}
@@ -145,7 +145,7 @@ export default async function VisitantePage() {
 
           {/* Endereço */}
           <div>
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
               Onde
             </p>
             <h2 className="font-display text-3xl font-bold text-white mb-8">
@@ -165,7 +165,7 @@ export default async function VisitantePage() {
                 "Segurança no estacionamento",
               ].map((item) => (
                 <div key={item} className="flex items-center gap-3 text-white/70 font-body text-sm">
-                  <svg className="w-4 h-4 text-[#c8a84b] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 text-[#32cdb6] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
                   {item}
@@ -176,7 +176,7 @@ export default async function VisitantePage() {
               href={church.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#c8a84b] hover:bg-[#e2c97e] text-[#1a1918] font-body font-semibold rounded-md transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] font-body font-semibold rounded-md transition-colors"
             >
               Abrir no Google Maps
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -199,24 +199,24 @@ export default async function VisitantePage() {
             />
           </div>
           <div>
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
               Nossa história
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-6">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-6">
               Plantada em 2004, crescendo até hoje
             </h2>
-            <p className="text-[#7a7570] font-body leading-relaxed mb-4">
+            <p className="text-[#2d7a6d] font-body leading-relaxed mb-4">
               A Igreja Batista Central Leste nasceu com um sonho simples: ser uma
               comunidade de fé genuína na Zona Leste de Manaus. Em 2004, um pequeno
               grupo de famílias se reuniu com o propósito de viver o Evangelho de
               forma prática e transformadora.
             </p>
-            <p className="text-[#7a7570] font-body leading-relaxed mb-4">
+            <p className="text-[#2d7a6d] font-body leading-relaxed mb-4">
               Ao longo dos anos, a IBCL cresceu em número e em impacto. Hoje temos
               ministérios para todas as idades, grupos de células em vários bairros
               e ações sociais que alcançam centenas de famílias em Manaus.
             </p>
-            <p className="text-[#7a7570] font-body leading-relaxed">
+            <p className="text-[#2d7a6d] font-body leading-relaxed">
               Nossa missão continua a mesma: proclamar o Evangelho de Jesus Cristo
               e fazer discípulos que transformam sua cidade.
             </p>
@@ -225,13 +225,13 @@ export default async function VisitantePage() {
       </section>
 
       {/* ── FAQ ── */}
-      <section className="py-24 bg-[#f0ede6]">
+      <section className="py-24 bg-[#eafaf8]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
               Dúvidas frequentes
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918]">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924]">
               Perguntas e respostas
             </h2>
           </div>
@@ -241,10 +241,10 @@ export default async function VisitantePage() {
                 key={idx}
                 className="bg-white rounded-xl p-6 group cursor-pointer"
               >
-                <summary className="font-display text-base font-bold text-[#1a1918] list-none flex items-center justify-between gap-4">
+                <summary className="font-display text-base font-bold text-[#0a2924] list-none flex items-center justify-between gap-4">
                   {faq.question}
                   <svg
-                    className="w-5 h-5 text-[#c8a84b] flex-shrink-0 group-open:rotate-180 transition-transform"
+                    className="w-5 h-5 text-[#32cdb6] flex-shrink-0 group-open:rotate-180 transition-transform"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -252,7 +252,7 @@ export default async function VisitantePage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                   </svg>
                 </summary>
-                <p className="mt-4 text-[#7a7570] font-body leading-relaxed text-sm">
+                <p className="mt-4 text-[#2d7a6d] font-body leading-relaxed text-sm">
                   {faq.answer}
                 </p>
               </details>
@@ -262,24 +262,24 @@ export default async function VisitantePage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-20 bg-[#c8a84b]">
+      <section className="py-20 bg-[#32cdb6]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-4">
+          <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-4">
             Pronto para nos visitar?
           </h2>
-          <p className="text-[#1a1918]/70 font-body mb-8">
+          <p className="text-[#0a2924]/70 font-body mb-8">
             Tem mais alguma dúvida? Nossa equipe vai adorar te responder.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href="/contato"
-              className="px-8 py-4 bg-[#1a1918] hover:bg-[#2d2b29] text-white font-body font-semibold rounded-md transition-colors"
+              className="px-8 py-4 bg-[#0a2924] hover:bg-[#145249] text-white font-body font-semibold rounded-md transition-colors"
             >
               Falar com a gente
             </Link>
             <Link
               href="/ministerios"
-              className="px-8 py-4 border-2 border-[#1a1918]/30 hover:border-[#1a1918] text-[#1a1918] font-body font-semibold rounded-md transition-colors"
+              className="px-8 py-4 border-2 border-[#0a2924]/30 hover:border-[#0a2924] text-[#0a2924] font-body font-semibold rounded-md transition-colors"
             >
               Ver ministérios
             </Link>

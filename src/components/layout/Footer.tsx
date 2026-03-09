@@ -36,14 +36,14 @@ export function Footer({ churchInfo }: Props) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#111110] text-white">
+    <footer className="bg-[#071d19] text-white">
       {/* Main footer */}
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         {/* Brand */}
         <div className="lg:col-span-1">
           <div className="flex items-center gap-3 mb-5">
-            <div className="w-10 h-10 rounded-full bg-[#c8a84b] flex items-center justify-center flex-shrink-0">
-              <span className="font-display text-[11px] font-bold text-[#1a1918] leading-none text-center">
+            <div className="w-10 h-10 rounded-full bg-[#32cdb6] flex items-center justify-center flex-shrink-0">
+              <span className="font-display text-[11px] font-bold text-[#0a2924] leading-none text-center">
                 IB
                 <br />
                 CL
@@ -51,7 +51,7 @@ export function Footer({ churchInfo }: Props) {
             </div>
             <div>
               <p className="font-display text-base font-bold leading-tight">IBCL</p>
-              <p className="text-[11px] text-[#c8a84b] uppercase tracking-widest font-body">
+              <p className="text-[11px] text-[#32cdb6] uppercase tracking-widest font-body">
                 Central Leste
               </p>
             </div>
@@ -66,7 +66,7 @@ export function Footer({ churchInfo }: Props) {
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 hover:bg-[#c8a84b] flex items-center justify-center transition-colors duration-200 text-gray-400 hover:text-[#1a1918]"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-[#32cdb6] flex items-center justify-center transition-colors duration-200 text-gray-400 hover:text-[#0a2924]"
                 aria-label={s.platform}
               >
                 {SOCIAL_ICONS[s.platform]}
@@ -77,7 +77,7 @@ export function Footer({ churchInfo }: Props) {
 
         {/* Navigation */}
         <div>
-          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#c8a84b] mb-5">
+          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#32cdb6] mb-5">
             Páginas
           </h4>
           <ul className="space-y-3">
@@ -96,7 +96,7 @@ export function Footer({ churchInfo }: Props) {
 
         {/* Horários */}
         <div>
-          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#c8a84b] mb-5">
+          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#32cdb6] mb-5">
             Horários dos cultos
           </h4>
           <ul className="space-y-3">
@@ -111,7 +111,7 @@ export function Footer({ churchInfo }: Props) {
 
         {/* Endereço */}
         <div>
-          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#c8a84b] mb-5">
+          <h4 className="text-xs font-body font-semibold uppercase tracking-widest text-[#32cdb6] mb-5">
             Onde estamos
           </h4>
           <address className="not-italic text-sm text-gray-400 font-body leading-relaxed mb-4">
@@ -125,7 +125,7 @@ export function Footer({ churchInfo }: Props) {
             href={churchInfo.mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm text-[#c8a84b] hover:text-[#e2c97e] font-body font-medium transition-colors"
+            className="text-sm text-[#32cdb6] hover:text-[#5bd7c5] font-body font-medium transition-colors"
           >
             Ver no mapa →
           </a>

@@ -23,10 +23,10 @@ export default async function ContatoPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1a1918] via-black/50 to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a2924] via-black/50 to-black/20" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-16">
-          <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+          <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
             Fale conosco
           </p>
           <h1 className="font-display text-5xl md:text-6xl font-bold text-white">
@@ -40,10 +40,10 @@ export default async function ContatoPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-16">
           {/* Contact Info */}
           <div>
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
               Informações
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-8">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-8">
               Como nos encontrar
             </h2>
 
@@ -90,9 +90,9 @@ export default async function ContatoPage() {
                 },
               ].map((item) => (
                 <div key={item.label} className="flex gap-4">
-                  <div className="w-11 h-11 rounded-full bg-[#c8a84b]/15 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-11 h-11 rounded-full bg-[#32cdb6]/15 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <svg
-                      className="w-5 h-5 text-[#c8a84b]"
+                      className="w-5 h-5 text-[#32cdb6]"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -101,14 +101,14 @@ export default async function ContatoPage() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-xs text-[#7a7570] font-body font-semibold uppercase tracking-wider mb-1">
+                    <p className="text-xs text-[#2d7a6d] font-body font-semibold uppercase tracking-wider mb-1">
                       {item.label}
                     </p>
                     <a
                       href={item.href}
                       target={item.label === "Endereço" ? "_blank" : undefined}
                       rel="noopener noreferrer"
-                      className="text-[#1a1918] font-body hover:text-[#c8a84b] transition-colors"
+                      className="text-[#0a2924] font-body hover:text-[#32cdb6] transition-colors"
                     >
                       {item.value}
                     </a>
@@ -119,7 +119,7 @@ export default async function ContatoPage() {
 
             {/* Redes sociais */}
             <div>
-              <p className="text-xs text-[#7a7570] font-body font-semibold uppercase tracking-wider mb-4">
+              <p className="text-xs text-[#2d7a6d] font-body font-semibold uppercase tracking-wider mb-4">
                 Redes sociais
               </p>
               <div className="flex gap-3">
@@ -129,7 +129,7 @@ export default async function ContatoPage() {
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 bg-[#f0ede6] hover:bg-[#c8a84b] rounded-lg text-sm font-body font-medium text-[#1a1918] capitalize transition-colors"
+                    className="px-4 py-2 bg-[#eafaf8] hover:bg-[#32cdb6] rounded-lg text-sm font-body font-medium text-[#0a2924] capitalize transition-colors"
                   >
                     {s.platform}
                   </a>
@@ -138,15 +138,15 @@ export default async function ContatoPage() {
             </div>
 
             {/* Horários */}
-            <div className="mt-10 p-6 bg-[#f0ede6] rounded-2xl">
-              <p className="text-xs text-[#7a7570] font-body font-semibold uppercase tracking-wider mb-4">
+            <div className="mt-10 p-6 bg-[#eafaf8] rounded-2xl">
+              <p className="text-xs text-[#2d7a6d] font-body font-semibold uppercase tracking-wider mb-4">
                 Horários de culto
               </p>
               <div className="space-y-3">
                 {church.services.map((s) => (
                   <div key={s.day} className="flex justify-between items-center font-body text-sm">
-                    <span className="font-semibold text-[#1a1918]">{s.day}</span>
-                    <span className="text-[#c8a84b] font-medium">
+                    <span className="font-semibold text-[#0a2924]">{s.day}</span>
+                    <span className="text-[#32cdb6] font-medium">
                       {s.times.join(" · ")}
                     </span>
                   </div>
@@ -157,54 +157,54 @@ export default async function ContatoPage() {
 
           {/* Contact Form */}
           <div>
-            <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+            <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
               Formulário
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-8">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-8">
               Envie uma mensagem
             </h2>
             <form className="space-y-5">
               <div className="grid sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-sm font-body font-semibold text-[#1a1918] mb-2">
+                  <label className="block text-sm font-body font-semibold text-[#0a2924] mb-2">
                     Nome *
                   </label>
                   <input
                     type="text"
                     required
                     placeholder="Seu nome completo"
-                    className="w-full px-4 py-3 bg-white border border-[#e8e4dc] rounded-xl text-sm font-body text-[#1a1918] placeholder-[#b8b4ae] focus:outline-none focus:border-[#c8a84b] focus:ring-2 focus:ring-[#c8a84b]/20 transition-all"
+                    className="w-full px-4 py-3 bg-white border border-[#adebe2] rounded-xl text-sm font-body text-[#0a2924] placeholder-[#b8b4ae] focus:outline-none focus:border-[#32cdb6] focus:ring-2 focus:ring-[#32cdb6]/20 transition-all"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-body font-semibold text-[#1a1918] mb-2">
+                  <label className="block text-sm font-body font-semibold text-[#0a2924] mb-2">
                     E-mail *
                   </label>
                   <input
                     type="email"
                     required
                     placeholder="seu@email.com"
-                    className="w-full px-4 py-3 bg-white border border-[#e8e4dc] rounded-xl text-sm font-body text-[#1a1918] placeholder-[#b8b4ae] focus:outline-none focus:border-[#c8a84b] focus:ring-2 focus:ring-[#c8a84b]/20 transition-all"
+                    className="w-full px-4 py-3 bg-white border border-[#adebe2] rounded-xl text-sm font-body text-[#0a2924] placeholder-[#b8b4ae] focus:outline-none focus:border-[#32cdb6] focus:ring-2 focus:ring-[#32cdb6]/20 transition-all"
                   />
                 </div>
               </div>
               <div>
-                <label className="block text-sm font-body font-semibold text-[#1a1918] mb-2">
+                <label className="block text-sm font-body font-semibold text-[#0a2924] mb-2">
                   Telefone / WhatsApp
                 </label>
                 <input
                   type="tel"
                   placeholder="(92) 9 9999-9999"
-                  className="w-full px-4 py-3 bg-white border border-[#e8e4dc] rounded-xl text-sm font-body text-[#1a1918] placeholder-[#b8b4ae] focus:outline-none focus:border-[#c8a84b] focus:ring-2 focus:ring-[#c8a84b]/20 transition-all"
+                  className="w-full px-4 py-3 bg-white border border-[#adebe2] rounded-xl text-sm font-body text-[#0a2924] placeholder-[#b8b4ae] focus:outline-none focus:border-[#32cdb6] focus:ring-2 focus:ring-[#32cdb6]/20 transition-all"
                 />
               </div>
               <div>
-                <label className="block text-sm font-body font-semibold text-[#1a1918] mb-2">
+                <label className="block text-sm font-body font-semibold text-[#0a2924] mb-2">
                   Assunto *
                 </label>
                 <select
                   required
-                  className="w-full px-4 py-3 bg-white border border-[#e8e4dc] rounded-xl text-sm font-body text-[#1a1918] focus:outline-none focus:border-[#c8a84b] focus:ring-2 focus:ring-[#c8a84b]/20 transition-all appearance-none"
+                  className="w-full px-4 py-3 bg-white border border-[#adebe2] rounded-xl text-sm font-body text-[#0a2924] focus:outline-none focus:border-[#32cdb6] focus:ring-2 focus:ring-[#32cdb6]/20 transition-all appearance-none"
                 >
                   <option value="">Selecione um assunto</option>
                   <option value="visita">Quero visitar a igreja</option>
@@ -217,19 +217,19 @@ export default async function ContatoPage() {
                 </select>
               </div>
               <div>
-                <label className="block text-sm font-body font-semibold text-[#1a1918] mb-2">
+                <label className="block text-sm font-body font-semibold text-[#0a2924] mb-2">
                   Mensagem *
                 </label>
                 <textarea
                   required
                   rows={5}
                   placeholder="Escreva sua mensagem..."
-                  className="w-full px-4 py-3 bg-white border border-[#e8e4dc] rounded-xl text-sm font-body text-[#1a1918] placeholder-[#b8b4ae] focus:outline-none focus:border-[#c8a84b] focus:ring-2 focus:ring-[#c8a84b]/20 transition-all resize-none"
+                  className="w-full px-4 py-3 bg-white border border-[#adebe2] rounded-xl text-sm font-body text-[#0a2924] placeholder-[#b8b4ae] focus:outline-none focus:border-[#32cdb6] focus:ring-2 focus:ring-[#32cdb6]/20 transition-all resize-none"
                 />
               </div>
               <button
                 type="submit"
-                className="w-full py-4 bg-[#c8a84b] hover:bg-[#e2c97e] text-[#1a1918] font-body font-semibold rounded-xl transition-colors text-base"
+                className="w-full py-4 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] font-body font-semibold rounded-xl transition-colors text-base"
               >
                 Enviar mensagem
               </button>

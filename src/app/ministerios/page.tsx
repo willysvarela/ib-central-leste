@@ -24,10 +24,10 @@ export default async function MinisteriosPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1a1918] via-black/50 to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a2924] via-black/50 to-black/20" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-16">
-          <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
+          <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-3">
             Serve com propósito
           </p>
           <h1 className="font-display text-5xl md:text-6xl font-bold text-white">
@@ -37,12 +37,12 @@ export default async function MinisteriosPage() {
       </section>
 
       {/* ── INTRO ── */}
-      <section className="py-20 bg-[#f0ede6]">
+      <section className="py-20 bg-[#eafaf8]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1a1918] mb-5">
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0a2924] mb-5">
             Um lugar para cada pessoa servir
           </h2>
-          <p className="text-[#7a7570] font-body text-lg leading-relaxed">
+          <p className="text-[#2d7a6d] font-body text-lg leading-relaxed">
             Acreditamos que cada pessoa foi criada com dons e propósito. Nossos
             ministérios existem para que você possa usar seus talentos para servir
             a Deus e às pessoas, crescendo junto com uma comunidade que te apoia.
@@ -83,15 +83,15 @@ export default async function MinisteriosPage() {
 
                   {/* Content */}
                   <div className="p-7">
-                    <p className="text-[#7a7570] font-body leading-relaxed mb-5">
+                    <p className="text-[#2d7a6d] font-body leading-relaxed mb-5">
                       {ministry.description}
                     </p>
-                    <div className="border-t border-[#f0ede6] pt-4 flex items-center justify-between">
+                    <div className="border-t border-[#eafaf8] pt-4 flex items-center justify-between">
                       <div className="text-sm font-body">
-                        <span className="text-[#7a7570]">Líder: </span>
-                        <span className="font-semibold text-[#1a1918]">{ministry.leader}</span>
+                        <span className="text-[#2d7a6d]">Líder: </span>
+                        <span className="font-semibold text-[#0a2924]">{ministry.leader}</span>
                         <span className="text-[#b8b4ae] mx-2">·</span>
-                        <span className="text-[#7a7570]">{ministry.meetingInfo}</span>
+                        <span className="text-[#2d7a6d]">{ministry.meetingInfo}</span>
                       </div>
                     </div>
                   </div>
@@ -103,14 +103,14 @@ export default async function MinisteriosPage() {
       </section>
 
       {/* ── ALSO CHECK DEPARTMENTS ── */}
-      <section className="py-16 bg-[#f0ede6]">
+      <section className="py-16 bg-[#eafaf8]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <p className="text-[#7a7570] font-body text-base mb-2">
+          <p className="text-[#2d7a6d] font-body text-base mb-2">
             Procurando pelos grupos de Kids, Teens, Jovem, Casais ou Maturidade Cristã?
           </p>
           <Link
             href="/departamentos"
-            className="text-[#c8a84b] hover:text-[#9e7f30] font-body font-semibold transition-colors"
+            className="text-[#32cdb6] hover:text-[#28a492] font-body font-semibold transition-colors"
           >
             Acesse a página de Departamentos →
           </Link>
@@ -118,9 +118,9 @@ export default async function MinisteriosPage() {
       </section>
 
       {/* ── HOW TO JOIN ── */}
-      <section className="py-24 bg-[#111110]">
+      <section className="py-24 bg-[#071d19]">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <p className="text-[#c8a84b] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
+          <p className="text-[#32cdb6] text-sm uppercase tracking-[0.2em] font-body font-semibold mb-4">
             Como participar
           </p>
           <h2 className="font-display text-4xl font-bold text-white mb-6">
@@ -134,7 +134,7 @@ export default async function MinisteriosPage() {
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href="/contato"
-              className="px-8 py-4 bg-[#c8a84b] hover:bg-[#e2c97e] text-[#1a1918] font-body font-semibold rounded-md transition-colors"
+              className="px-8 py-4 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] font-body font-semibold rounded-md transition-colors"
             >
               Entrar em contato
             </Link>

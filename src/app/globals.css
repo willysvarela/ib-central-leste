@@ -1,39 +1,65 @@
 @import "tailwindcss";
 
 @theme {
-  /* ── Colors ── */
-  --color-gold: #c8a84b;
-  --color-gold-light: #e2c97e;
-  --color-gold-dark: #9e7f30;
-  --color-charcoal: #1a1918;
-  --color-charcoal-light: #2d2b29;
-  --color-cream: #f9f6f0;
-  --color-muted: #7a7570;
-  --color-muted-light: #b8b4ae;
-  --color-surface: #f0ede6;
-  --color-dark-section: #111110;
+  /* ── Brand Palette ── */
+
+  /* Turquoise (PRIMARY) */
+  --color-turquoise-50:  #eafaf8;
+  --color-turquoise-100: #d6f5f0;
+  --color-turquoise-200: #adebe2;
+  --color-turquoise-300: #84e1d3;
+  --color-turquoise-400: #5bd7c5;
+  --color-turquoise-500: #32cdb6;
+  --color-turquoise-600: #28a492;
+  --color-turquoise-700: #1e7b6d;
+  --color-turquoise-800: #145249;
+  --color-turquoise-900: #0a2924;
+  --color-turquoise-950: #071d19;
+
+  /* Cotton Candy (secondary accent — energy, CTAs) */
+  --color-candy-50:  #fde8e9;
+  --color-candy-400: #ed4551;
+  --color-candy-500: #e81725;
+  --color-candy-600: #ba121e;
+
+  /* Mauve (tertiary — creative, teens) */
+  --color-mauve-400: #b54ce6;
+  --color-mauve-500: #a320df;
+  --color-mauve-600: #8219b3;
+
+  /* Banana Cream (warm highlight) */
+  --color-banana-300: #f6eb6f;
+  --color-banana-500: #f0dd0f;
+  --color-banana-600: #c0b10c;
+
+  /* Ghost White (deep blue accent) */
+  --color-ghost-400: #3363ff;
+  --color-ghost-500: #003bff;
+  --color-ghost-600: #0030cc;
+
+  /* ── Semantic tokens ── */
+  --color-primary:        var(--color-turquoise-500);
+  --color-primary-light:  var(--color-turquoise-400);
+  --color-primary-dark:   var(--color-turquoise-600);
+  --color-dark-bg:        var(--color-turquoise-950);
+  --color-section-dark:   var(--color-turquoise-900);
+  --color-surface:        var(--color-turquoise-50);
 
   /* ── Fonts ── */
   --font-display: var(--font-playfair), "Georgia", serif;
-  --font-body: var(--font-dm-sans), "Helvetica Neue", sans-serif;
-
-  /* ── Spacing ── */
-  --spacing-section: 6rem;
+  --font-body:    var(--font-dm-sans), "Helvetica Neue", sans-serif;
 }
 
 /* ── Base ── */
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background-color: var(--color-cream);
-  color: var(--color-charcoal);
+  background-color: #f0faf8;
+  color: #0a2924;
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
 
-/* ── Typography ── */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   font-weight: 700;
@@ -41,66 +67,8 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
-/* ── Custom Utilities ── */
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-  
-  .font-display {
-    font-family: var(--font-display);
-  }
-
-  .font-body {
-    font-family: var(--font-body);
-  }
-
-  .bg-gold {
-    background-color: var(--color-gold);
-  }
-
-  .text-gold {
-    color: var(--color-gold);
-  }
-
-  .border-gold {
-    border-color: var(--color-gold);
-  }
-
-  .text-muted {
-    color: var(--color-muted);
-  }
-
-  .bg-cream {
-    background-color: var(--color-cream);
-  }
-
-  .bg-surface {
-    background-color: var(--color-surface);
-  }
-
-  .bg-dark-section {
-    background-color: var(--color-dark-section);
-  }
-
-  .bg-charcoal {
-    background-color: var(--color-charcoal);
-  }
-
-  .section-padding {
-    padding-top: var(--spacing-section);
-    padding-bottom: var(--spacing-section);
-  }
-}
-
 /* ── Scrollbar ── */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: var(--color-cream);
-}
-::-webkit-scrollbar-thumb {
-  background: var(--color-muted-light);
-  border-radius: 3px;
-}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #eafaf8; }
+::-webkit-scrollbar-thumb { background: #84e1d3; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #32cdb6; }

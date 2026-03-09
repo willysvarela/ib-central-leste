@@ -32,7 +32,7 @@ export function Header({ churchInfo }: Props) {
   const headerBg =
     isHome && !scrolled
       ? "bg-transparent"
-      : "bg-[#1a1918]/97 backdrop-blur-md shadow-lg";
+      : "bg-[#0a2924]/97 backdrop-blur-md shadow-lg";
 
   const textColor = "text-white";
 
@@ -43,8 +43,8 @@ export function Header({ churchInfo }: Props) {
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-18 py-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-full bg-[#c8a84b] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
-            <span className="font-display text-[10px] font-bold text-[#1a1918] leading-none">
+          <div className="w-9 h-9 rounded-full bg-[#32cdb6] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+            <span className="font-display text-[10px] font-bold text-[#0a2924] leading-none">
               IB
               <br />
               CL
@@ -54,7 +54,7 @@ export function Header({ churchInfo }: Props) {
             <p className={`font-display text-sm font-bold leading-tight ${textColor}`}>
               {churchInfo.shortName}
             </p>
-            <p className="text-[10px] text-[#c8a84b] uppercase tracking-widest font-body leading-tight">
+            <p className="text-[10px] text-[#32cdb6] uppercase tracking-widest font-body leading-tight">
               Central Leste
             </p>
           </div>
@@ -71,8 +71,8 @@ export function Header({ churchInfo }: Props) {
                 className={`px-4 py-2 text-sm font-body font-medium rounded-md transition-all duration-200
                   ${
                     active
-                      ? "text-[#c8a84b]"
-                      : `${textColor} hover:text-[#c8a84b]`
+                      ? "text-[#32cdb6]"
+                      : `${textColor} hover:text-[#32cdb6]`
                   }`}
               >
                 {item.label}
@@ -85,7 +85,7 @@ export function Header({ churchInfo }: Props) {
         <div className="hidden lg:flex items-center gap-3">
           <Link
             href="/visitante"
-            className="px-5 py-2.5 bg-[#c8a84b] hover:bg-[#e2c97e] text-[#1a1918] text-sm font-body font-semibold rounded-md transition-all duration-200 whitespace-nowrap"
+            className="px-5 py-2.5 bg-[#32cdb6] hover:bg-[#5bd7c5] text-[#0a2924] text-sm font-body font-semibold rounded-md transition-all duration-200 whitespace-nowrap"
           >
             Planejar visita
           </Link>
@@ -113,7 +113,7 @@ export function Header({ churchInfo }: Props) {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden bg-[#1a1918] transition-all duration-300 overflow-hidden ${
+        className={`lg:hidden bg-[#0a2924] transition-all duration-300 overflow-hidden ${
           menuOpen ? "max-h-screen py-4" : "max-h-0"
         }`}
       >
@@ -126,7 +126,7 @@ export function Header({ churchInfo }: Props) {
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
                 className={`py-3 px-3 text-base font-body border-b border-white/10 last:border-0 transition-colors ${
-                  active ? "text-[#c8a84b]" : "text-white hover:text-[#c8a84b]"
+                  active ? "text-[#32cdb6]" : "text-white hover:text-[#32cdb6]"
                 }`}
               >
                 {item.label}
@@ -136,7 +136,7 @@ export function Header({ churchInfo }: Props) {
           <Link
             href="/visitante"
             onClick={() => setMenuOpen(false)}
-            className="mt-4 py-3 px-4 bg-[#c8a84b] text-[#1a1918] text-center font-semibold rounded-md font-body"
+            className="mt-4 py-3 px-4 bg-[#32cdb6] text-[#0a2924] text-center font-semibold rounded-md font-body"
           >
             Planejar visita
           </Link>

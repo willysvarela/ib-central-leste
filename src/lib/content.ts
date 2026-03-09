@@ -309,7 +309,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       meetingInfo: "Ensaios: Sábados às 17h",
       image:
         "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
-      color: "#C8A84B",
+      color: "#32CDB6",
     },
     {
       id: "mulheres",
@@ -320,7 +320,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       meetingInfo: "Quinzenais — Sábados às 15h",
       image:
         "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=800&q=80",
-      color: "#7B4F9E",
+      color: "#32cdb6",
     },
     {
       id: "homens",
@@ -331,7 +331,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       meetingInfo: "Sábados às 7h (café da manhã)",
       image:
         "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=80",
-      color: "#1A3A5C",
+      color: "#3363ff",
     },
     {
       id: "missoes",
@@ -342,7 +342,7 @@ export async function getMinistries(): Promise<Ministry[]> {
       meetingInfo: "Reuniões mensais — primeira quarta",
       image:
         "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
-      color: "#8B1A1A",
+      color: "#c0b10c",
     },
   ];
 }
@@ -359,7 +359,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "O IBCL Kids existe para que cada criança conheça Jesus de um jeito real. Acreditamos que a fé deve ser plantada cedo — por isso criamos um ambiente seguro, divertido e biblicamente rico para crianças de 3 a 11 anos. Funcionamos aos domingos durante os cultos, em paralelo à programação dos adultos, para que toda a família possa crescer ao mesmo tempo.",
     leaders: "Rickson e Dayane",
     meetingInfo: "Domingo, durante os cultos (8h e 19h)",
-    color: "#E07B39",
+    color: "#e81725",
     image: "https://images.unsplash.com/photo-1540479859555-17af45c78602?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80",
@@ -380,7 +380,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "Os anos da adolescência moldam quem somos para sempre. O IBCL Teens é um lugar onde jovens de 12 a 14 anos podem ser honestos, fazer perguntas difíceis e construir uma fé que seja genuinamente deles — em um ambiente de amizade, cuidado e verdade. Nos reunimos todo sábado às 16h.",
     leaders: "Willys e Maisa",
     meetingInfo: "Todo sábado, às 16h",
-    color: "#2D6A4F",
+    color: "#a320df",
     image: "https://images.unsplash.com/photo-1529156069-d6a44e580cb6?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1529156069-d6a44e580cb6?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80",
@@ -401,7 +401,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "O IBCL Jovem é um movimento de jovens acima de 15 anos comprometidos com a Palavra de Deus e com a missão de transformar Manaus. Nossos encontros são aos sábados às 19h — cheios de adoração autêntica, pregação bíblica e comunhão real. Aqui você encontra um lugar para crescer, servir e descobrir o propósito de Deus para a sua vida.",
     leaders: "Joanison e Jucielly",
     meetingInfo: "Todo sábado, às 19h",
-    color: "#1A3A5C",
+    color: "#3363ff",
     image: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1483389127117-b6a2102724ae?auto=format&fit=crop&w=800&q=80",
@@ -421,7 +421,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "O IBCL Casais acredita que um casamento saudável começa em Deus. Por isso reunimos casais em dois formatos: os Grupos de Oração (GOs) — encontros semanais em casas por toda a cidade — e eventos especiais que aprofundam o relacionamento entre os casais e com Deus. Seja você um casal com anos de história ou recém-casados, há um grupo perto de você.",
     leaders: "Drielle e Gabriel",
     meetingInfo: "GOs semanais + Eventos especiais",
-    color: "#7B4F9E",
+    color: "#32cdb6",
     image: "https://images.unsplash.com/photo-1529070538774-1843cb3265bb?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1529070538774-1843cb3265bb?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80",
@@ -441,7 +441,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "A oração é o fundamento de tudo o que fazemos na IBCL. Nossos Grupos de Oração são espaços de intercessão, adoração e intimidade com Deus que acontecem regularmente ao longo da semana. Acreditamos que coisas extraordinárias acontecem quando a igreja ora com persistência e fé.",
     leaders: "Liderança pastoral",
     meetingInfo: "Regularmente — consulte a agenda",
-    color: "#8B1A1A",
+    color: "#c0b10c",
     image: "https://images.unsplash.com/photo-1507692049790-de58290a4759?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1507692049790-de58290a4759?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1524508762098-d40de8a22fa0?auto=format&fit=crop&w=800&q=80",
@@ -462,7 +462,7 @@ const DEPARTMENTS_DATA: Department[] = [
     overview: "A Maturidade Cristã celebra que a fé não tem data de validade. É um ministério dedicado a membros com mais de 60 anos — pessoas que carregam décadas de história com Deus e têm muito a ensinar. Aqui encontram cuidado pastoral, amizades genuínas e oportunidades de continuar servindo e deixando legado.",
     leaders: "Evanildo e Ada",
     meetingInfo: "Regularmente — consulte a agenda",
-    color: "#9e7f30",
+    color: "#1e7b6d",
     image: "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80",
     heroImage: "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1920&q=80",
     secondImage: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80",

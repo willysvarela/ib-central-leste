@@ -120,10 +120,10 @@ export default async function DepartmentPage({
             >
               Quem somos
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918] mb-6">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924] mb-6">
               O que é o {dept.name}?
             </h2>
-            <p className="text-[#7a7570] font-body text-lg leading-relaxed mb-8">
+            <p className="text-[#2d7a6d] font-body text-lg leading-relaxed mb-8">
               {dept.overview}
             </p>
 
@@ -139,8 +139,8 @@ export default async function DepartmentPage({
                   </svg>
                 </div>
                 <div>
-                  <p className="text-xs text-[#7a7570] font-body font-semibold uppercase tracking-wider mb-1">Líderes</p>
-                  <p className="text-[#1a1918] font-body font-medium">{dept.leaders}</p>
+                  <p className="text-xs text-[#2d7a6d] font-body font-semibold uppercase tracking-wider mb-1">Líderes</p>
+                  <p className="text-[#0a2924] font-body font-medium">{dept.leaders}</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -153,8 +153,8 @@ export default async function DepartmentPage({
                   </svg>
                 </div>
                 <div>
-                  <p className="text-xs text-[#7a7570] font-body font-semibold uppercase tracking-wider mb-1">Quando</p>
-                  <p className="text-[#1a1918] font-body font-medium">{dept.meetingInfo}</p>
+                  <p className="text-xs text-[#2d7a6d] font-body font-semibold uppercase tracking-wider mb-1">Quando</p>
+                  <p className="text-[#0a2924] font-body font-medium">{dept.meetingInfo}</p>
                 </div>
               </div>
             </div>
@@ -176,7 +176,7 @@ export default async function DepartmentPage({
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="py-24 bg-[#f0ede6]">
+      <section className="py-24 bg-[#eafaf8]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <p
@@ -185,7 +185,7 @@ export default async function DepartmentPage({
             >
               Como funciona
             </p>
-            <h2 className="font-display text-4xl font-bold text-[#1a1918]">
+            <h2 className="font-display text-4xl font-bold text-[#0a2924]">
               O que fazemos
             </h2>
           </div>
@@ -204,10 +204,10 @@ export default async function DepartmentPage({
                     <Icon name={feature.icon} />
                   </span>
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#1a1918] mb-3">
+                <h3 className="font-display text-lg font-bold text-[#0a2924] mb-3">
                   {feature.title}
                 </h3>
-                <p className="text-[#7a7570] font-body text-sm leading-relaxed">
+                <p className="text-[#2d7a6d] font-body text-sm leading-relaxed">
                   {feature.description}
                 </p>
               </div>
@@ -237,7 +237,7 @@ export default async function DepartmentPage({
       </section>
 
       {/* ── CONTACT / CTA ── */}
-      <section className="py-24 bg-[#111110]">
+      <section className="py-24 bg-[#071d19]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-start">
           {/* Left: info */}
           <div>
@@ -315,7 +315,7 @@ export default async function DepartmentPage({
               </div>
               <button
                 type="submit"
-                className="w-full py-4 font-body font-semibold rounded-xl transition-all text-[#1a1918] hover:opacity-90"
+                className="w-full py-4 font-body font-semibold rounded-xl transition-all text-[#0a2924] hover:opacity-90"
                 style={{ backgroundColor: dept.color }}
               >
                 Enviar — entraremos em contato
@@ -329,11 +329,11 @@ export default async function DepartmentPage({
       </section>
 
       {/* ── BACK LINK ── */}
-      <div className="bg-[#f0ede6] py-8">
+      <div className="bg-[#eafaf8] py-8">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <Link
             href="/departamentos"
-            className="inline-flex items-center gap-2 text-[#7a7570] hover:text-[#1a1918] font-body text-sm font-medium transition-colors group"
+            className="inline-flex items-center gap-2 text-[#2d7a6d] hover:text-[#0a2924] font-body text-sm font-medium transition-colors group"
           >
             <svg className="w-4 h-4 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16l-4-4m0 0l4-4m-4 4h18" />
